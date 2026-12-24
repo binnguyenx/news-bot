@@ -1,0 +1,4 @@
+*
+!newsbot/
+!newsbot/*.py
+newsbot/__pycache__/
